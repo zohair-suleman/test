@@ -34,7 +34,7 @@ class UserService {
 // Sample usage
 const userService = new UserService();
 
-userService.addUser({ id: 1, name: "John Doe", email: "john@example.com" });
+// userService.addUser({ id: 1, name: "John Doe", email: "john@example.com" });
 userService.addUser({ id: 2, name: "Jane Smith", email: "jane@example.com" });
 
 console.log("All users:", userService.getAllUsers());
